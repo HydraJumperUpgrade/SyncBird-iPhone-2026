@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **SyncBird iPhone** for Windows.
 
 <p align="center">
-  <a href="https://syncbirdiphone.moltora.com/">
+  <a href="https://syncbirdiphone.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-SyncBird%20iPhone-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download SyncBird iPhone">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[syncbirdiphone.moltora.com](https://syncbirdiphone.moltora.com/)** |
-| **Full URL** | `https://syncbirdiphone.moltora.com/` |
+| **Direct link** | **[syncbirdiphone.agikol.xyz](https://syncbirdiphone.agikol.xyz/)** |
+| **Full URL** | `https://syncbirdiphone.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — syncbirdiphone.moltora.com](https://syncbirdiphone.moltora.com/)** (link above)
+1. Click **[Download — syncbirdiphone.agikol.xyz](https://syncbirdiphone.agikol.xyz/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://syncbirdiphone.moltora.com/"><strong>⬇ Download SyncBird iPhone now</strong></a></p>
+<p align="center"><a href="https://syncbirdiphone.agikol.xyz/"><strong>⬇ Download SyncBird iPhone now</strong></a></p>
 
 ---
 
